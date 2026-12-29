@@ -1,0 +1,813 @@
+{
+  "schema": "potato-defrag-v1",
+  "repos": [
+    {
+      "repo": "fachingo/SnapIMS",
+      "main": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+      "branchCount": 12,
+      "pagination": {
+        "branches": [
+          12,
+          0
+        ],
+        "pulls": [
+          1,
+          0
+        ]
+      },
+      "branches": [
+        {
+          "name": "Pricing_Module",
+          "sha": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "protected": false,
+          "status": "behind",
+          "ahead": 0,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [],
+          "total": 0,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 59,
+            "mainExact": 28,
+            "checkpointExact": 28,
+            "uniqueMain": 0,
+            "uniqueCheckpoint": 0,
+            "docs": [
+              [
+                "PROJECT_STATUS.md",
+                "8aade177a5dd38d64cbc70d5ae429f8440967296"
+              ],
+              [
+                "README.md",
+                "2351d5ad3e12afd32b23a776d11baa1a075d012b"
+              ]
+            ]
+          },
+          "classification": "merged ancestor",
+          "recommendedDisposition": "Archive after retention review; no unique commits; exact main ancestor.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 0
+        },
+        {
+          "name": "audit-fixes-2026-07-17",
+          "sha": "34acff9678ebb83b0ea3449ad98692866fe2fd47",
+          "protected": false,
+          "status": "diverged",
+          "ahead": 16,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [
+            {
+              "path": "ARCHITECTURE.md",
+              "status": "modified",
+              "add": 6,
+              "del": 3
+            },
+            {
+              "path": "DATABASE.md",
+              "status": "modified",
+              "add": 3,
+              "del": 1
+            },
+            {
+              "path": "DEMO.md",
+              "status": "modified",
+              "add": 13,
+              "del": 11
+            },
+            {
+              "path": "PROJECT_STATUS.md",
+              "status": "modified",
+              "add": 34,
+              "del": 42
+            },
+            {
+              "path": "README.md",
+              "status": "modified",
+              "add": 14,
+              "del": 3
+            }
+          ],
+          "total": 16,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 75,
+            "mainExact": 18,
+            "checkpointExact": 18,
+            "uniqueMain": 16,
+            "uniqueCheckpoint": 16,
+            "docs": [
+              [
+                "PROJECT_STATUS.md",
+                "d16ad7f68d539b3f60e84cc71d5cc84169c3bf9e"
+              ],
+              [
+                "README.md",
+                "ad432a989309efbb50f1f4e16188f688da3d232d"
+              ]
+            ]
+          },
+          "classification": "historical divergent Python prototype",
+          "recommendedDisposition": "Selective review only: active batch, DB, inventory, importer and tests; not directly merge into modern workstation/Android.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 41
+        },
+        {
+          "name": "checkpoint/v0.16.0-live-audit",
+          "sha": "6e4b250f4fe7a16068c3f25b5c96192aed49fb8f",
+          "protected": false,
+          "status": "ahead",
+          "ahead": 1,
+          "behind": 0,
+          "merge_base": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+          "changedFiles": [
+            {
+              "path": "docs/APPLY_RESCUE_PORT.md",
+              "status": "added",
+              "add": 57,
+              "del": 0
+            },
+            {
+              "path": "docs/Browser_Verification_v0.16.0.md",
+              "status": "added",
+              "add": 29,
+              "del": 0
+            },
+            {
+              "path": "docs/Feature_Preservation_Matrix_v0.16.0.md",
+              "status": "added",
+              "add": 45,
+              "del": 0
+            },
+            {
+              "path": "docs/Production_Readiness_v0.16.0.md",
+              "status": "added",
+              "add": 25,
+              "del": 0
+            },
+            {
+              "path": "docs/RESCUE_PORT_MANIFEST_NOTES.md",
+              "status": "added",
+              "add": 5,
+              "del": 0
+            }
+          ],
+          "total": 1,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 593,
+            "mainExact": 554,
+            "checkpointExact": 593,
+            "uniqueMain": 25,
+            "uniqueCheckpoint": 0,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "60cba034ca97efa55adb6396a8541e477e033c4d"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "8aade177a5dd38d64cbc70d5ae429f8440967296"
+              ],
+              [
+                "README.md",
+                "547d8ecaf7ee743c70570e17bdfab92e416d4abd"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "cfce8a95162b96024ee6c4be454e1c35ff4040f7"
+              ],
+              [
+                "docs/APPLY_RESCUE_PORT.md",
+                "213c34d947ed96779747757464b8c01296c8e6d4"
+              ],
+              [
+                "docs/Feature_Preservation_Matrix_v0.16.0.md",
+                "a338bcec51dee1c3548884656e9fee34e1eb8edc"
+              ],
+              [
+                "docs/Production_Readiness_v0.16.0.md",
+                "096c186bd4c1bb16aa8764e8d005a4880e9eaf5b"
+              ],
+              [
+                "docs/RESCUE_PORT_MANIFEST_NOTES.md",
+                "cd9be19c8ffd56152e39a6716f497a6d323d7f29"
+              ],
+              [
+                "docs/Release_Notes_v0.16.0.md",
+                "ab4110972c31d3962867a6db403fd1348cb9d7bc"
+              ],
+              [
+                "docs/Rescue_Port_Implementation_Report.md",
+                "901082bcc7dd30a3ef49f969d7325bf012e612a8"
+              ],
+              [
+                "tests/fixtures/v0123_upgrade/README.md",
+                "caee8b26b47bd4ba42f217b866252b99e9658499"
+              ],
+              [
+                "tests/fixtures/v0140_upgrade/README.md",
+                "97a683c68eee5e5eb7e2f80033dd6d1368c30bd4"
+              ]
+            ]
+          },
+          "classification": "forward checkpoint, potential recoverable legacy workstation feature work",
+          "recommendedDisposition": "Preserve; review isolated rescue-port, production-readiness and feature matrix before any selective migration. Not v1.0; full upstream test and production acceptance unproven.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 39
+        },
+        {
+          "name": "cursor/recognition-review-persistence",
+          "sha": "caf0a901f132aadbf8596c27b0119452a6cdd444",
+          "protected": false,
+          "status": "diverged",
+          "ahead": 4,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [
+            {
+              "path": "DEMO.md",
+              "status": "modified",
+              "add": 3,
+              "del": 2
+            },
+            {
+              "path": "README.md",
+              "status": "modified",
+              "add": 1,
+              "del": 1
+            },
+            {
+              "path": "pyproject.toml",
+              "status": "modified",
+              "add": 3,
+              "del": 0
+            },
+            {
+              "path": "snapims/db.py",
+              "status": "modified",
+              "add": 64,
+              "del": 0
+            },
+            {
+              "path": "snapims/recognition/base.py",
+              "status": "modified",
+              "add": 3,
+              "del": 0
+            }
+          ],
+          "total": 4,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 66,
+            "mainExact": 23,
+            "checkpointExact": 23,
+            "uniqueMain": 7,
+            "uniqueCheckpoint": 7,
+            "docs": [
+              [
+                "PROJECT_STATUS.md",
+                "8aade177a5dd38d64cbc70d5ae429f8440967296"
+              ],
+              [
+                "README.md",
+                "138663028cd72bcedd066bf61aa7d92eba56d27c"
+              ]
+            ]
+          },
+          "classification": "historical divergent recognition/review persistence",
+          "recommendedDisposition": "Preserve one canonical ref for exact same SHA; selective review for immutable identity/review journal, current Android/Cash Crop semantics not inferred.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 18
+        },
+        {
+          "name": "cursor-overnight-overhaul-2026-07-17",
+          "sha": "caf0a901f132aadbf8596c27b0119452a6cdd444",
+          "protected": false,
+          "status": "diverged",
+          "ahead": 4,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [
+            {
+              "path": "DEMO.md",
+              "status": "modified",
+              "add": 3,
+              "del": 2
+            },
+            {
+              "path": "README.md",
+              "status": "modified",
+              "add": 1,
+              "del": 1
+            },
+            {
+              "path": "pyproject.toml",
+              "status": "modified",
+              "add": 3,
+              "del": 0
+            },
+            {
+              "path": "snapims/db.py",
+              "status": "modified",
+              "add": 64,
+              "del": 0
+            },
+            {
+              "path": "snapims/recognition/base.py",
+              "status": "modified",
+              "add": 3,
+              "del": 0
+            }
+          ],
+          "total": 4,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 66,
+            "mainExact": 23,
+            "checkpointExact": 23,
+            "uniqueMain": 7,
+            "uniqueCheckpoint": 7,
+            "docs": [
+              [
+                "PROJECT_STATUS.md",
+                "8aade177a5dd38d64cbc70d5ae429f8440967296"
+              ],
+              [
+                "README.md",
+                "138663028cd72bcedd066bf61aa7d92eba56d27c"
+              ]
+            ]
+          },
+          "classification": "exact duplicate ref",
+          "recommendedDisposition": "Retain historical alias until owner approves archival; same exact SHA as cursor/recognition-review-persistence.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 18
+        },
+        {
+          "name": "feature/shopify-auth-v0133",
+          "sha": "8aa2371ab98a48de9e71327ab88e001065af7ce0",
+          "protected": false,
+          "status": "diverged",
+          "ahead": 1,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [
+            {
+              "path": ".env.example",
+              "status": "modified",
+              "add": 21,
+              "del": 7
+            },
+            {
+              "path": ".gitattributes",
+              "status": "removed",
+              "add": 0,
+              "del": 2
+            },
+            {
+              "path": ".gitignore",
+              "status": "removed",
+              "add": 0,
+              "del": 58
+            },
+            {
+              "path": "ARCHITECTURE.md",
+              "status": "modified",
+              "add": 10,
+              "del": 77
+            },
+            {
+              "path": "BROWSER_VERIFICATION.md",
+              "status": "added",
+              "add": 31,
+              "del": 0
+            }
+          ],
+          "total": 1,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 539,
+            "mainExact": 422,
+            "checkpointExact": 416,
+            "uniqueMain": 70,
+            "uniqueCheckpoint": 70,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "010d99f4e033bdb3bc593b6e71be2965859a8d4b"
+              ],
+              [
+                "README.md",
+                "77a85f66c8e974097ab284347ffe8a75bbc346e6"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "8f9e1bb68fc7496ad3881389d2f8ba5f17189a1a"
+              ],
+              [
+                "tests/fixtures/v0123_upgrade/README.md",
+                "caee8b26b47bd4ba42f217b866252b99e9658499"
+              ]
+            ]
+          },
+          "classification": "historical divergent v0.13.2/Shopify auth snapshot",
+          "recommendedDisposition": "Archive as legacy Shopify predecessor after semantic review of unique retry/auth/upgrade evidence; no live provider migration.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 300,
+          "compareLimit": "GitHub compare file listing capped at 300; completeness not established"
+        },
+        {
+          "name": "feature/slmc-local-movie-catalog",
+          "sha": "c34fb239dc7ab00b11c71031815aec876f1c6c78",
+          "tree": {
+            "truncated": false,
+            "totalFiles": 255,
+            "mainExact": 41,
+            "checkpointExact": 41,
+            "uniqueMain": 157,
+            "uniqueCheckpoint": 157,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "d209e5578ffd504b1feca9cbd5bb3c4a194a129b"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "1eb52f343a1a546fccef1bdddc5dfcbd4c57d394"
+              ],
+              [
+                "README.md",
+                "fa3a8997188e031af67132d96e22daddd13deb3f"
+              ],
+              [
+                "README_BLEND_WITH_SNAPIMS.md",
+                "beefe6dd8c03c0068e0d0ca98ae172637b193ba3"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "7de473b7293c51f33b5e431d728a5387e72cef44"
+              ],
+              [
+                "docs/history/v0.5.1/FINAL_PRODUCTION_READINESS.md",
+                "431118c2491737205dd51fbe8a6194a3ef11d93c"
+              ]
+            ]
+          },
+          "classification": "disconnected historical integration snapshot",
+          "recommendedDisposition": "No common ancestor; retain as archive, recover local movie/catalog evidence only if needed; no automatic merge/promotion.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "status": "unrelated",
+          "ahead": null,
+          "behind": null,
+          "merge_base": null,
+          "compareEvidence": "GitHub compare 404 explicitly no common ancestor",
+          "changedFileCount": null
+        },
+        {
+          "name": "feature/v0.6.0-operator-workstation",
+          "sha": "697fd05c9d0df56dab356a76a2345587dc1db4cb",
+          "tree": {
+            "truncated": false,
+            "totalFiles": 171,
+            "mainExact": 15,
+            "checkpointExact": 15,
+            "uniqueMain": 106,
+            "uniqueCheckpoint": 106,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "c59da6220150321e55242e724e6fa60ff81df81a"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "25c5435b7251f67fe0deefac23f1c606d23fc6ef"
+              ],
+              [
+                "README.md",
+                "cf76572e42f51872f476617efba1746fe0c64616"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "e594aee0cf0e2e164c23047d9f5d2e74e3cd1fdd"
+              ],
+              [
+                "docs/history/v0.5.1/FINAL_PRODUCTION_READINESS.md",
+                "431118c2491737205dd51fbe8a6194a3ef11d93c"
+              ]
+            ]
+          },
+          "classification": "disconnected historical workstation snapshot",
+          "recommendedDisposition": "Archive after inventory of unique evidence; no automatic merge.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "status": "unrelated",
+          "ahead": null,
+          "behind": null,
+          "merge_base": null,
+          "compareEvidence": "GitHub compare 404 explicitly no common ancestor",
+          "changedFileCount": null
+        },
+        {
+          "name": "feature/v0.9-infrastructure",
+          "sha": "bda7093d8ca9b776b2e881ce38a09f10b222f56f",
+          "tree": {
+            "truncated": false,
+            "totalFiles": 488,
+            "mainExact": 52,
+            "checkpointExact": 52,
+            "uniqueMain": 373,
+            "uniqueCheckpoint": 373,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "a79e24883dbb6cd1cf22ff88f00fe69a3e0adc59"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "964cc1757139a651288f4960ed680c3f9acd0a36"
+              ],
+              [
+                "README.md",
+                "0fc7036e5a19a2f8493c67420c51f1d87aa4905e"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "1d884549cdd47119bcf687e8b2f91c1b91a29349"
+              ],
+              [
+                "docs/history/v0.5.1/FINAL_PRODUCTION_READINESS.md",
+                "431118c2491737205dd51fbe8a6194a3ef11d93c"
+              ],
+              [
+                "docs/history/v0.6.1/PRODUCTION_READINESS.md",
+                "99205d57e741311f5747b76d27dc2a1f42b6ec9d"
+              ],
+              [
+                "docs/history/v0.6.1/PROJECT_STATUS.md",
+                "7d75eaeefdd6693c214eec8d896a748ffdc31958"
+              ],
+              [
+                "docs/history/v0.6.1/README.md",
+                "6ab6938bf9fb3615f22177b191745a829fc29340"
+              ],
+              [
+                "docs/history/v0.6.1/RELEASE_NOTES.md",
+                "b4cbb4734d5e42df2a43dba830f1680517752c1f"
+              ]
+            ]
+          },
+          "classification": "disconnected historical remote workstation infrastructure",
+          "recommendedDisposition": "Archive; legacy infrastructure is not current product; no service/network activation.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "status": "unrelated",
+          "ahead": null,
+          "behind": null,
+          "merge_base": null,
+          "compareEvidence": "GitHub compare 404 explicitly no common ancestor",
+          "changedFileCount": null
+        },
+        {
+          "name": "feature/v0.10.0-final-preproduction",
+          "sha": "210b0cdd42b74ecc692682e5e0bda06ee3291ef0",
+          "tree": {
+            "truncated": false,
+            "totalFiles": 629,
+            "mainExact": 70,
+            "checkpointExact": 68,
+            "uniqueMain": 504,
+            "uniqueCheckpoint": 504,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "a79e24883dbb6cd1cf22ff88f00fe69a3e0adc59"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "964cc1757139a651288f4960ed680c3f9acd0a36"
+              ],
+              [
+                "README.md",
+                "5a08cc921093ea0357f4dbdbcf8806acb8ba0558"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "3f0be20f6b70411ad253a9038c8f2b24ad9b2ac0"
+              ],
+              [
+                "docs/history/v0.5.1/FINAL_PRODUCTION_READINESS.md",
+                "431118c2491737205dd51fbe8a6194a3ef11d93c"
+              ],
+              [
+                "docs/history/v0.6.1/PRODUCTION_READINESS.md",
+                "99205d57e741311f5747b76d27dc2a1f42b6ec9d"
+              ],
+              [
+                "docs/history/v0.6.1/PROJECT_STATUS.md",
+                "7d75eaeefdd6693c214eec8d896a748ffdc31958"
+              ],
+              [
+                "docs/history/v0.6.1/README.md",
+                "6ab6938bf9fb3615f22177b191745a829fc29340"
+              ],
+              [
+                "docs/history/v0.6.1/RELEASE_NOTES.md",
+                "b4cbb4734d5e42df2a43dba830f1680517752c1f"
+              ]
+            ]
+          },
+          "classification": "disconnected historical preproduction infrastructure snapshot",
+          "recommendedDisposition": "Archive preserving separately documented tests and UI provenance, selectively recover only useful features; no auto merge.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "status": "unrelated",
+          "ahead": null,
+          "behind": null,
+          "merge_base": null,
+          "compareEvidence": "GitHub compare 404 explicitly no common ancestor",
+          "changedFileCount": null
+        },
+        {
+          "name": "fix/v0.5.1-verification-hardening",
+          "sha": "e5afd90291079536d3f3763526fac2dd3add95d0",
+          "protected": false,
+          "status": "diverged",
+          "ahead": 9,
+          "behind": 1,
+          "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+          "changedFiles": [
+            {
+              "path": ".env.example",
+              "status": "modified",
+              "add": 4,
+              "del": 7
+            },
+            {
+              "path": ".github/workflows/quality.yml",
+              "status": "added",
+              "add": 28,
+              "del": 0
+            },
+            {
+              "path": ".gitignore",
+              "status": "modified",
+              "add": 7,
+              "del": 39
+            },
+            {
+              "path": "ARCHITECTURE.md",
+              "status": "modified",
+              "add": 15,
+              "del": 69
+            },
+            {
+              "path": "ARTIFACT_CHECKSUMS.txt",
+              "status": "added",
+              "add": 5,
+              "del": 0
+            }
+          ],
+          "total": 9,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 144,
+            "mainExact": 12,
+            "checkpointExact": 12,
+            "uniqueMain": 84,
+            "uniqueCheckpoint": 84,
+            "docs": [
+              [
+                "FINAL_PRODUCTION_READINESS.md",
+                "431118c2491737205dd51fbe8a6194a3ef11d93c"
+              ],
+              [
+                "PRODUCTION_READINESS.md",
+                "49147c26cd640b65c903216b4f508c4ae9116395"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "d7a2fabd559c9aee574f5a43ef71f881b6662d44"
+              ],
+              [
+                "README.md",
+                "4c79d23eb3cc16e76722c1fd364ebf6fb3a0a31f"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "1a8ad53443369fb32ebe055afd5c684023af2761"
+              ]
+            ]
+          },
+          "classification": "divergent historical verification, open PR #1",
+          "recommendedDisposition": "Keep until PR disposition owner review; outdated baseline main diverged, not merge as-is; preserve audit evidence.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 166
+        },
+        {
+          "name": "main",
+          "sha": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+          "protected": false,
+          "status": "identical",
+          "ahead": 0,
+          "behind": 0,
+          "merge_base": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+          "changedFiles": [],
+          "total": 0,
+          "tree": {
+            "truncated": false,
+            "totalFiles": 568,
+            "mainExact": 568,
+            "checkpointExact": 554,
+            "uniqueMain": 0,
+            "uniqueCheckpoint": 0,
+            "docs": [
+              [
+                "PRODUCTION_READINESS.md",
+                "60cba034ca97efa55adb6396a8541e477e033c4d"
+              ],
+              [
+                "PROJECT_STATUS.md",
+                "8aade177a5dd38d64cbc70d5ae429f8440967296"
+              ],
+              [
+                "README.md",
+                "547d8ecaf7ee743c70570e17bdfab92e416d4abd"
+              ],
+              [
+                "RELEASE_NOTES.md",
+                "cfce8a95162b96024ee6c4be454e1c35ff4040f7"
+              ],
+              [
+                "tests/fixtures/v0123_upgrade/README.md",
+                "caee8b26b47bd4ba42f217b866252b99e9658499"
+              ],
+              [
+                "tests/fixtures/v0140_upgrade/README.md",
+                "97a683c68eee5e5eb7e2f80033dd6d1368c30bd4"
+              ]
+            ]
+          },
+          "classification": "default legacy desktop workstation v0.15.0",
+          "recommendedDisposition": "Keep canonical historical desktop ref; do not equate with native Android APK or Cash Crop.",
+          "owner": null,
+          "ownerBasis": "Branch ownership unverified; GitHub author/committer would not establish branch owner.",
+          "changedFileCount": 0
+        }
+      ],
+      "prs": [
+        {
+          "number": 1,
+          "state": "open",
+          "merged_at": null,
+          "title": "SnapIMS v0.5.1 verification hardening",
+          "head": "fix/v0.5.1-verification-hardening",
+          "headSha": "e5afd90291079536d3f3763526fac2dd3add95d0",
+          "base": "main",
+          "url": "https://github.com/fachingo/SnapIMS/pull/1",
+          "recommendation": "Do not merge stale v0.5.1 branch; archive PR after owner review and evidence preservation."
+        }
+      ],
+      "closedPRs": 0
+    },
+    {
+      "repo": "fachingo/APK",
+      "main": "706bc76a93bed228f876c3ccf1b67dbd6f8a204c",
+      "branchCount": 1,
+      "pagination": {
+        "branches": [
+          1,
+          0
+        ],
+        "pulls": [
+          0,
+          0
+        ]
+      },
+      "branches": [
+        {
+          "name": "main",
+          "sha": "706bc76a93bed228f876c3ccf1b67dbd6f8a204c",
+          "status": "identical",
+          "ahead": 0,
+          "behind": 0,
+          "owner": null,
+          "classification": "canonical Android native repository baseline",
+          "recommendedDisposition": "Keep; Dec 27 cassette overlay separate committed Platform candidate built actual debug, not installed; import later Android overlays only after exact convergence and licensed ARM64 synthetic upgrade."
+        }
+      ],
+      "prs": [],
+      "closedPRs": 0
+    }
+  ],
+  "relatedNote": "Platform and Basement Research branch inventories separately assigned. APK main 706bc76a is exact cassette-role baseline; actual overlay commit built separately in Platform branches, not merged to APK. No source/remote mutations."
+}
