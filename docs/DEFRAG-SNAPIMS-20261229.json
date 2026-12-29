@@ -1,0 +1,843 @@
+{
+  "schema": "potato-defrag-snapims-inventory-v1",
+  "repository": "fachingo/SnapIMS",
+  "baseline_main": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+  "coverage": {
+    "remote_refs": 12,
+    "unique_heads": 11,
+    "branch_search_pagination_exhausted": true,
+    "pr_search_query": "repo:fachingo/SnapIMS is:pr",
+    "pr_search_results": 0,
+    "note": "No PRs returned; not proof of external or historical local handoffs. No MACMINT accessed, no tests rerun. Git ancestry and representative path blob identity independently checked via connector; full tree/semantic equivalence not asserted."
+  },
+  "branches": [
+    {
+      "ref": "Pricing_Module",
+      "head": "045d91f91aaabced14f64115d84725b77bc27c4a",
+      "head_commit_title": "Initial SnapIMS prototype with OpenAI vision recognition",
+      "head_date": "2026-07-17T02:04:06Z",
+      "classification": "SUPERSEDED",
+      "disposition": "Prototype head is exact ancestor of main; branch name does not prove a standalone pricing implementation. Preserve recovery ref; historical ancestry alone does not establish semantic parity.",
+      "ancestry": {
+        "status": "behind",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 0,
+        "behind": 1,
+        "compare_files_returned": 0,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/inventory.py",
+          "branch_blob": "95f5b15cd618a6dd35221fd32d9dd95c222539a6",
+          "main_blob": "c934d261f00e4a617278da95839c465053e53791",
+          "comparison": "different"
+        },
+        {
+          "path": "snapims/processor.py",
+          "branch_blob": "0c7731cdf8bac8c50f477f83410ca020c4cd3b8e",
+          "main_blob": "1b4a661932f24b10c5099ec9ad88f72c1fff04ee",
+          "comparison": "different"
+        }
+      ],
+      "evidence_refs": [],
+      "preserve": true
+    },
+    {
+      "ref": "audit-fixes-2026-07-17",
+      "head": "34acff9678ebb83b0ea3449ad98692866fe2fd47",
+      "head_commit_title": "fix: repair item-level Review approval workflow",
+      "head_date": "2026-07-18T18:46:41Z",
+      "classification": "UNIQUE UNMERGED WORK",
+      "disposition": "16 unique commits from shared prototype; durable active batch/review persistence paths not found at main using exact-path checks. Compare functionality against current desktop and bridge before porting; retain historical evidence.",
+      "ancestry": {
+        "status": "diverged",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 16,
+        "behind": 1,
+        "compare_files_returned": 41,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/active_batch.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/db.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/interpreter.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/inventory.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/manifests.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/models.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/processor.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/qr.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/base.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/keyboard.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/keyboard_component/index.html",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/progress.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/providers.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/reconciliation.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/repository.py",
+          "status": "added"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/recognition/review.py",
+          "branch_blob": "8ee779b5bd7a19e1fccfd2448335a580b46c8b11",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        },
+        {
+          "path": "snapims/active_batch.py",
+          "branch_blob": "862f22ce70e11b8e0b06331a095097538a99c3e2",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "PROJECT_STATUS.md",
+          "blob": "d16ad7f68d539b3f60e84cc71d5cc84169c3bf9e",
+          "url": "https://github.com/fachingo/SnapIMS/blob/34acff9678ebb83b0ea3449ad98692866fe2fd47/PROJECT_STATUS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "checkpoint/v0.16.0-live-audit",
+      "head": "6e4b250f4fe7a16068c3f25b5c96192aed49fb8f",
+      "head_commit_title": "checkpoint: v0.16.0 operator-first live audit baseline",
+      "head_date": "2026-08-11T03:07:48Z",
+      "classification": "INTEGRATION CANDIDATE",
+      "disposition": "One direct successor to main adds operator-first pricing, taxonomy, lifecycle, review and search; documented unpassed full suite/current integrated browser. Unique product changes, not approved for adoption. Compare with current Cash Crop and Bedrock contracts; no blanket merge.",
+      "ancestry": {
+        "status": "ahead",
+        "merge_base": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+        "ahead": 1,
+        "behind": 0,
+        "compare_files_returned": 39,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/__init__.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/operator_first/__init__.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/data_sources.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/help_registry.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/lifecycle.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/pricing.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/review.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/search.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/operator_first/taxonomy.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/base.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/providers.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/shopify/client.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/shopify/jobs.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/shopify/service.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/web/app.py",
+          "status": "modified"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/operator_first/pricing.py",
+          "branch_blob": "2e1c1026e76a2807fa7e3324de8e8e477eff4f36",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        },
+        {
+          "path": "snapims/operator_first/lifecycle.py",
+          "branch_blob": "6a96fff030bf8ddc35a1ea846dc331a7b7e58462",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "docs/Production_Readiness_v0.16.0.md",
+          "blob": "096c186bd4c1bb16aa8764e8d005a4880e9eaf5b",
+          "url": "https://github.com/fachingo/SnapIMS/blob/6e4b250f4fe7a16068c3f25b5c96192aed49fb8f/docs/Production_Readiness_v0.16.0.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "cursor/recognition-review-persistence",
+      "head": "caf0a901f132aadbf8596c27b0119452a6cdd444",
+      "head_commit_title": "Enhance Review workstation with validation, metadata, and queue navigation.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+      "head_date": "2026-07-17T16:00:24Z",
+      "classification": "UNIQUE UNMERGED WORK",
+      "disposition": "Four unique commits including recognition review persistence/reconciliation; exact sampled paths not found on main. Preserve both aliases until owner retirement decision; inspect behavior/future use not merely file names.",
+      "ancestry": {
+        "status": "diverged",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 4,
+        "behind": 1,
+        "compare_files_returned": 18,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/db.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/base.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/keyboard.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/keyboard_component/index.html",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/providers.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/reconciliation.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/repository.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/review.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/review_ui.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/service.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_batch_recognition.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_recognition.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_recognition_review.py",
+          "status": "added"
+        },
+        {
+          "path": "tests/test_streamlit.py",
+          "status": "modified"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/recognition/repository.py",
+          "branch_blob": "f0386a4d5e87672caed50e673c992ed4da2ad3cf",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        },
+        {
+          "path": "snapims/recognition/reconciliation.py",
+          "branch_blob": "c6169ea24b1845f21c8a68ccdccf3d9e191f7c85",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "PROJECT_STATUS.md",
+          "blob": "8aade177a5dd38d64cbc70d5ae429f8440967296",
+          "url": "https://github.com/fachingo/SnapIMS/blob/caf0a901f132aadbf8596c27b0119452a6cdd444/PROJECT_STATUS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "cursor-overnight-overhaul-2026-07-17",
+      "head": "caf0a901f132aadbf8596c27b0119452a6cdd444",
+      "head_commit_title": "Enhance Review workstation with validation, metadata, and queue navigation.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+      "head_date": "2026-07-17T16:00:24Z",
+      "classification": "UNIQUE UNMERGED WORK",
+      "disposition": "Exact same SHA as cursor/recognition-review-persistence; duplicate REF not duplicate functionality relative to main. Preserve both now; eventual retirement of one alias could preserve the same exact commit via the other only after owner verifies use/dependency and approves.",
+      "ancestry": {
+        "status": "diverged",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 4,
+        "behind": 1,
+        "compare_files_returned": 18,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/db.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/base.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/keyboard.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/keyboard_component/index.html",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/providers.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/reconciliation.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/repository.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/review.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/review_ui.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/recognition/service.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_batch_recognition.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_recognition.py",
+          "status": "modified"
+        },
+        {
+          "path": "tests/test_recognition_review.py",
+          "status": "added"
+        },
+        {
+          "path": "tests/test_streamlit.py",
+          "status": "modified"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/recognition/repository.py",
+          "branch_blob": "f0386a4d5e87672caed50e673c992ed4da2ad3cf",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        },
+        {
+          "path": "snapims/recognition/reconciliation.py",
+          "branch_blob": "c6169ea24b1845f21c8a68ccdccf3d9e191f7c85",
+          "main_blob": null,
+          "comparison": "unavailable_on_one_or_both_refs"
+        }
+      ],
+      "evidence_refs": [],
+      "preserve": true
+    },
+    {
+      "ref": "feature/shopify-auth-v0133",
+      "head": "8aa2371ab98a48de9e71327ab88e001065af7ce0",
+      "head_commit_title": "Release SnapIMS v0.13.2 baseline",
+      "head_date": "2026-08-05T00:55:56Z",
+      "classification": "PARTIALLY INCORPORATED",
+      "disposition": "Two sampled import modules are byte/blob-identical to main but full-tree equality not shown, compare list reaches API 300-row limit; preserve v0.13.2 release artifacts/rollback. Historical Shopify use superseded by current platform strategy; no live reconnection.",
+      "ancestry": {
+        "status": "diverged",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 1,
+        "behind": 1,
+        "compare_files_returned": 300,
+        "compare_file_list_may_be_truncated": true,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/__init__.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/auth.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/bulk.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/__init__.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/admin.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/db.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/migrations/0001_initial.sql",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/models.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/normalization.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/service.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/catalog/wikipedia.py",
+          "status": "added"
+        },
+        {
+          "path": "snapims/cli.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/config.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/db.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/demo.py",
+          "status": "modified"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/import_v0130.py",
+          "branch_blob": "e486f5322e335f079ee73e43f5b2ba69cc7a348e",
+          "main_blob": "e486f5322e335f079ee73e43f5b2ba69cc7a348e",
+          "comparison": "same"
+        },
+        {
+          "path": "snapims/import_repair.py",
+          "branch_blob": "e5d790ecbbf5e552c815aebdb6b1e1f822548c05",
+          "main_blob": "e5d790ecbbf5e552c815aebdb6b1e1f822548c05",
+          "comparison": "same"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "TEST_RESULTS.md",
+          "blob": "7fec32e12fc465488000dc7d46333d8a0e2d208f",
+          "url": "https://github.com/fachingo/SnapIMS/blob/8aa2371ab98a48de9e71327ab88e001065af7ce0/TEST_RESULTS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "feature/slmc-local-movie-catalog",
+      "head": "c34fb239dc7ab00b11c71031815aec876f1c6c78",
+      "head_commit_title": "Add package manifest and patch bundle",
+      "head_date": "2026-07-25T10:35:59Z",
+      "classification": "UNKNOWN — REQUIRES REVIEW",
+      "disposition": "No common ancestor; SLMC integration package separate from desktop release and both sampled catalog implementations differ from main. Preserve provenance, patch series and source-backed model. Compare data migration/FTS/links vs current Bedrock before reuse.",
+      "ancestry": {
+        "status": "no_common_ancestor_reported",
+        "merge_base": null,
+        "ahead": null,
+        "behind": null,
+        "compare_files_returned": null,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": "No common ancestor between 5c790dce8cedc45e6495a36a0778cef46632e6cf and c34fb239dc7ab00b11c71031815aec876f1c6c78."
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/catalog/service.py",
+          "branch_blob": "4d19883c77c0100b9a0999da4d0dc5695aeaf314",
+          "main_blob": "bc72baada8573f0378f5d59c26351373cc84797b",
+          "comparison": "different"
+        },
+        {
+          "path": "snapims/catalog/admin.py",
+          "branch_blob": "1359931eeeb3d46a382355acefc10a6430018f3c",
+          "main_blob": "f176ccec17997823b553708a19b42da570fc8cd8",
+          "comparison": "different"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "README_BLEND_WITH_SNAPIMS.md",
+          "blob": "beefe6dd8c03c0068e0d0ca98ae172637b193ba3",
+          "url": "https://github.com/fachingo/SnapIMS/blob/c34fb239dc7ab00b11c71031815aec876f1c6c78/README_BLEND_WITH_SNAPIMS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "feature/v0.6.0-operator-workstation",
+      "head": "697fd05c9d0df56dab356a76a2345587dc1db4cb",
+      "head_commit_title": "fix: resolve quality gate lint failures",
+      "head_date": "2026-07-25T06:48:55Z",
+      "classification": "UNKNOWN — REQUIRES REVIEW",
+      "disposition": "No common ancestor; operator-first historical FastAPI/Jinja and CSV/batch checkpoint. Main web app differs. Retain workflow fixtures/docs; cannot infer semantic coverage from main version.",
+      "ancestry": {
+        "status": "no_common_ancestor_reported",
+        "merge_base": null,
+        "ahead": null,
+        "behind": null,
+        "compare_files_returned": null,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": "No common ancestor between 5c790dce8cedc45e6495a36a0778cef46632e6cf and 697fd05c9d0df56dab356a76a2345587dc1db4cb."
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/bulk.py",
+          "branch_blob": null,
+          "main_blob": "3ed5e07fef58d6a5ce92a9d1de8d421fafe992e6",
+          "comparison": "unavailable_on_one_or_both_refs"
+        },
+        {
+          "path": "snapims/web/app.py",
+          "branch_blob": "7270574b18136c584773ad347e5ec249bbcdefa5",
+          "main_blob": "2cc3ef0e4bbb9e573d89e255b7191c22cc6b7602",
+          "comparison": "different"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "TEST_RESULTS.md",
+          "blob": "cfb6a3ab0328d0bbe5a08bd810d84070c4b8a7cf",
+          "url": "https://github.com/fachingo/SnapIMS/blob/697fd05c9d0df56dab356a76a2345587dc1db4cb/TEST_RESULTS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "feature/v0.9-infrastructure",
+      "head": "bda7093d8ca9b776b2e881ce38a09f10b222f56f",
+      "head_commit_title": "Finalize infrastructure diagnostics and deployment tooling",
+      "head_date": "2026-07-26T22:18:05Z",
+      "classification": "PARTIALLY INCORPORATED",
+      "disposition": "No common ancestor, but one sampled historical installer blob is identical to main; manager differs. Preserve historical deployment docs/scripts; do not reinstate old remote infrastructure or treat URLs as live. Validate current requirements before reuse.",
+      "ancestry": {
+        "status": "no_common_ancestor_reported",
+        "merge_base": null,
+        "ahead": null,
+        "behind": null,
+        "compare_files_returned": null,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": "No common ancestor between 5c790dce8cedc45e6495a36a0778cef46632e6cf and bda7093d8ca9b776b2e881ce38a09f10b222f56f."
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/manager.py",
+          "branch_blob": "7aa42f23891d599a0e13c126b956037ec76fbed0",
+          "main_blob": "e625e0709d39e9a2cb1b8cddc28061ef5eb38c15",
+          "comparison": "different"
+        },
+        {
+          "path": "scripts/install_guacamole.sh",
+          "branch_blob": "51d59c1314703f7f4916c4022c9005454d86a397",
+          "main_blob": "51d59c1314703f7f4916c4022c9005454d86a397",
+          "comparison": "same"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "TEST_RESULTS.md",
+          "blob": "8983a7d8fc9df3496c5e3090ed55f606c5676b76",
+          "url": "https://github.com/fachingo/SnapIMS/blob/bda7093d8ca9b776b2e881ce38a09f10b222f56f/TEST_RESULTS.md"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "feature/v0.10.0-final-preproduction",
+      "head": "210b0cdd42b74ecc692682e5e0bda06ee3291ef0",
+      "head_commit_title": "fix: exclude operator guide binaries from hygiene scan",
+      "head_date": "2026-07-31T02:59:29Z",
+      "classification": "PARTIALLY INCORPORATED",
+      "disposition": "No common ancestor; auth blob matches main; Shopify service differs. Historical preproduction gates not current deployment proof. Preserve v0.10.1 receipts and compare authorized current requirements.",
+      "ancestry": {
+        "status": "no_common_ancestor_reported",
+        "merge_base": null,
+        "ahead": null,
+        "behind": null,
+        "compare_files_returned": null,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": "No common ancestor between 5c790dce8cedc45e6495a36a0778cef46632e6cf and 210b0cdd42b74ecc692682e5e0bda06ee3291ef0."
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/auth.py",
+          "branch_blob": "c4fb17780edce8f9a2497fbc1ff85b81da0c9df8",
+          "main_blob": "c4fb17780edce8f9a2497fbc1ff85b81da0c9df8",
+          "comparison": "same"
+        },
+        {
+          "path": "snapims/shopify/service.py",
+          "branch_blob": "959cea167ce80989abcb02086a3e0827083de114",
+          "main_blob": "3eeadb6d3ac98a0f8d894fc8572fa208ca1fcb72",
+          "comparison": "different"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "path": "release-evidence/v0.10.1/local-verification/summary.json",
+          "blob": "3c31489dae6864936b8d5071065cbb566872d8c1",
+          "url": "https://github.com/fachingo/SnapIMS/blob/210b0cdd42b74ecc692682e5e0bda06ee3291ef0/release-evidence/v0.10.1/local-verification/summary.json"
+        }
+      ],
+      "preserve": true
+    },
+    {
+      "ref": "fix/v0.5.1-verification-hardening",
+      "head": "e5afd90291079536d3f3763526fac2dd3add95d0",
+      "head_commit_title": "chore: connect v0.5.1 reconstruction to original GitHub history",
+      "head_date": "2026-07-25T00:25:03Z",
+      "classification": "UNIQUE UNMERGED WORK",
+      "disposition": "Nine unique commits since common initial prototype; 166 path differences from merge base; app and recognition files differ from main. Preserve quality audit evidence and compare essential UX/durability invariants; avoid regression or legacy provider activation.",
+      "ancestry": {
+        "status": "diverged",
+        "merge_base": "045d91f91aaabced14f64115d84725b77bc27c4a",
+        "ahead": 9,
+        "behind": 1,
+        "compare_files_returned": 166,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [
+        {
+          "path": "snapims/__init__.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/cli.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/config.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/db.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/demo.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/images.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/interpreter.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/inventory.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/manifests.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/models.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/pipeline.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/processor.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/protocol.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/qr.py",
+          "status": "modified"
+        },
+        {
+          "path": "snapims/recognition/__init__.py",
+          "status": "modified"
+        }
+      ],
+      "exact_path_blob_samples": [
+        {
+          "path": "snapims/web/app.py",
+          "branch_blob": "17df665d3c72b710417e005d5f46016c03404aff",
+          "main_blob": "2cc3ef0e4bbb9e573d89e255b7191c22cc6b7602",
+          "comparison": "different"
+        },
+        {
+          "path": "snapims/recognition/service.py",
+          "branch_blob": "68b6968f109255a2a5a4bfb2f1b82cdac7e5772c",
+          "main_blob": "1275c35a534098a891a898670f868c9db39c1e79",
+          "comparison": "different"
+        }
+      ],
+      "evidence_refs": [],
+      "preserve": true
+    },
+    {
+      "ref": "main",
+      "head": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+      "head_commit_title": "Fix Shopify draft creation, inventory and media uploads",
+      "head_date": "2026-08-06T00:11:07Z",
+      "classification": "ACTIVE",
+      "disposition": "Current authoritative desktop-repo head only (v0.15.0). Not Android APK nor Platform Cash Crop; Shopify-era release docs do not authorize production/reconnection. Retain as rollback reference.",
+      "ancestry": {
+        "status": "identical",
+        "merge_base": "5c790dce8cedc45e6495a36a0778cef46632e6cf",
+        "ahead": 0,
+        "behind": 0,
+        "compare_files_returned": 0,
+        "compare_file_list_may_be_truncated": false,
+        "compare_error": null
+      },
+      "changed_from_merge_base_sample": [],
+      "exact_path_blob_samples": [],
+      "evidence_refs": [
+        {
+          "path": "TEST_RESULTS.md",
+          "blob": "364f3fa87179195330d466bee07958acab90d280",
+          "url": "https://github.com/fachingo/SnapIMS/blob/5c790dce8cedc45e6495a36a0778cef46632e6cf/TEST_RESULTS.md"
+        },
+        {
+          "path": "V1_PRODUCTION_ACCEPTANCE_GAPS.md",
+          "blob": "139216b66bae9a95757899b5ddbcd1ef218d0861",
+          "url": "https://github.com/fachingo/SnapIMS/blob/5c790dce8cedc45e6495a36a0778cef46632e6cf/V1_PRODUCTION_ACCEPTANCE_GAPS.md"
+        }
+      ],
+      "preserve": true
+    }
+  ],
+  "cross_repository_boundary": {
+    "android": "Public APK separate repository; #89 cassette overlay compiled against 706bc76a, independently recorded Platform #85 comment 8116196256; actual device/upgrade still not tested.",
+    "cash_crop": "Platform ed27a591 offline DEB 0.1.9~acq1-4 independently recorded focused 29 passes/1 age skip in #85 comment 8172963626; separate branch not a desktop SnapIMS release. Real eBay not qualified. Keep historical Shopify inactive."
+  },
+  "evidence_summary": {
+    "5c790dce": "TEST_RESULTS.md reports 299 passes/3 skips, 52 Chromium checks; live Shopify/OpenAI not run in that sandbox.",
+    "6e4b250": "Production_Readiness_v0.16.0.md reports scoped operator-first SQLite/syntax tests; full upstream suite/browser and live gates not claimable.",
+    "8aa2371": "TEST_RESULTS.md reports 273 pass/3 skip and 33 browser checks, clean/upgrade/restart; report historical.",
+    "34acff9": "PROJECT_STATUS cites earlier 21b7a09 checkpoint 249 pass; later exact-head test not independently reproduced.",
+    "caf0a90": "PROJECT_STATUS cites 154 pass/quality; source persisted review implementation not main ancestor.",
+    "697fd05": "TEST_RESULTS reports 123 pass, browser and compile; locally unavailable Ruff from artifact environment.",
+    "bda7093": "TEST_RESULTS report explicitly v0.7 baseline (174/1 skip), not proof v0.9 integration.",
+    "210b0cd": "v0.10.1 local-verification summary reports multiple pass/exit0 commands; not current native or production acceptance.",
+    "e5afd90": "README reports 110 tests/Chromium, quality tools unavailable in reconstruction; not actual current owner workbench."
+  },
+  "retirement_policy": "No branch removal/rename/merge or product source edits. Same-ref alias only a possible later owner-reviewed retirement with verified references and recoverable SHA. Ancestor means history contained, not every feature retained. Recovery evidence remains preserved."
+}
